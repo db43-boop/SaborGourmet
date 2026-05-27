@@ -1,0 +1,5 @@
+com\saborgourmet\saborgourmet\ProductoDAO.class
+com\saborgourmet\saborgourmet\controller\PrimaryController.class
+com\saborgourmet\saborgourmet\App.class
+com\saborgourmet\saborgourmet\ConexionDB.class
+com\saborgourmet\saborgourmet\Producto.class
